@@ -2,7 +2,7 @@
 	"$schema": "../schema/app.schema.json",
 	"slug": "gospeak",
 	"name": "GOSpeak",
-	"author": "NoelOrin",
+	"author": "GOSpeak-org",
 	"kind": "web",
 	"platforms": [
 		"win",
@@ -10,7 +10,7 @@
 		"mac"
 	],
 	"group": "chat",
-	"url": "https://gospeak-org.github.io/GOSpeak/",
+	"url": "https://noelorin.github.io/GOSpeak/",
 	"repo": "GOSpeak-org/GOSpeak",
 	"summary": {
 		"en": "MyGo desktop client for GOSpeak, a self-hosted game voice and text chat app with tray and overlay.",
